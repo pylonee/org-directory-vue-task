@@ -38,6 +38,8 @@ git clone <url-репозитория>
 cd org-directory
 ```
 
+2. Откройте файл index.html в браузере
+
 ### Способ 2: С использованием live-server
 
 1. Установите live-server:
